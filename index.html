@@ -1,0 +1,362 @@
+
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="AutoRent - Renta de autos premium. Landing page creada con HTML, CSS y JavaScript.">
+<title>AutoRent | Renta de Autos</title>
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+     <!-- ================= NAVBAR ================= -->
+     <header class="navbar">
+       <div class="container nav-inner">
+         <a href="#inicio" class="logo">
+             Auto<span>Rent</span>
+            <small>RENT A CAR</small>
+              </a>
+                 
+    <nav>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#inicio" class="active">Inicio</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#contacto">Contáctenos</a></li>
+        <li><a href="#contacto" class="btn nav-cta">Reservar</a></li>
+      </ul>
+    </nav>
+       
+          <button class="menu-btn" id="menuBtn" aria-label="Abrir menú">☰</button>
+            </div>
+      </header>
+   
+   <!-- ================= HERO ================= -->
+             
+          <section class="hero" id="inicio">
+             <div class="container hero-grid">
+               <div class="hero-copy reveal">
+                  <div class="hero-kicker"><span></span> Tu destino, nuestro motor</div>
+
+                   <h1>
+                    Bienvenidos a
+                     <span>Renta de Autos</span>
+                    </h1>
+                       <p>
+                          Encuentra el vehículo ideal para cada viaje. Autos modernos,
+                          cómodos y seguros con una experiencia de renta rápida y sencilla.
+                        </p>
+
+              <div class="hero-actions">
+                  <a href="#servicios" class="btn">Ver vehículos →</a>
+                  <a href="#contacto" class="btn btn-dark">Solicitar información</a>
+              </div>    
+              
+      <div class="hero-stats">
+        <div class="stat">
+          <strong>9K+</strong>
+          <span>Clientes satisfechos</span>
+        </div>
+        <div class="stat">
+          <strong>670+</strong>
+          <span>Vehículos disponibles</span>
+        </div>
+        <div class="stat">
+          <strong>13</strong>
+          <span>Años de experiencia</span>
+        </div>
+      </div>
+            </div>
+
+    <div class="hero-car reveal">
+      <img class="car-image"  src="img/Auto1.jpg" alt="Auto deportivo para renta">
+      <div class="hero-badge"> 
+        <div>    
+          <strong>24/7</strong>
+          <span>Atención<br>personalizada</span>
+        </div>
+      </div>
+    </div>
+            </div>
+          </section>
+            
+          <!-- ================= NOSOTROS ================= -->
+          
+             <section class="section agency" id="nosotros">
+                 <div class="container agency-grid">
+                      <div class="agency-image reveal image-color" >
+                        <img src="img/azul-claro.jpg" alt="Vehículo premium">
+                    </div>
+
+                      <div class="agency-copy reveal">
+                         <div class="eyebrow">Nuestra agencia</div>
+                         <h2>Más que un auto,<br><span>tu libertad.</span></h2>
+
+                        <p>
+                           En AutoRent hacemos que cada viaje comience de la mejor manera.
+                           Contamos con una selección de vehículos para viajes familiares,
+                           negocios, vacaciones y experiencias premium.  
+                        </p>
+
+                              <div class="checks">
+                                <div class="check"><i>✓</i> Vehículos modernos</div>
+                                <div class="check"><i>✓</i> Reservas rápidas</div>
+                                <div class="check"><i>✓</i> Precios transparentes</div>
+                                <div class="check"><i>✓</i> Atención personalizada</div>
+                              </div> 
+
+                          <a href="#contacto" class="btn">Conocer más →</a>
+                    </div>
+                </div>
+             </section>   
+
+               <!-- ================= NUMEROS ================= -->
+   <section class="numbers">
+  <div class="container number-grid">
+
+    <div class="number reveal">
+      <strong data-count="9875">0</strong>
+      <span>Clientes satisfechos</span>
+    </div>
+
+    <div class="number reveal">
+      <strong data-count="672">0</strong>
+      <span>Vehículos disponibles</span>
+    </div>
+
+    <div class="number reveal">
+      <strong data-count="13">0</strong>
+      <span>Años de experiencia</span>
+    </div>
+
+  </div>
+</section>
+
+
+               <!-- ================= SERVICIOS ================= -->
+
+              <section class="section services" id="servicios">
+                 <div class="container">
+
+                      <div class="section-head reveal">
+                        <div class="eyebrow">Nuestra flota</div>
+                        <h2 class="section-title">Vehículos para cada ocasión</h2>
+                        <p class="section-text">
+                          Elige entre diferentes categorías y encuentra el vehículo
+                          perfecto para tu próximo destino.
+                        </p>
+                    </div>
+
+                            <div class="service-filter reveal">
+                                <button class="filter active" data-filter="all">Todos</button>
+                                <button class="filter" data-filter="economico">Económicos</button>
+                                <button class="filter" data-filter="ejecutivo">Ejecutivos</button>
+                                <button class="filter" data-filter="camioneta">Camionetas</button>
+                                <button class="filter" data-filter="lujo">Lujo</button>
+                              </div>
+
+
+                        <div class="cards">
+
+           <article class="card reveal" data-category="economico">
+        <div class="card-img">
+          <img src="img/azul.jpg" alt="Auto económico">
+          <span class="card-tag">ECONÓMICO</span>
+        </div>
+        <div class="card-body">
+          <h3>Auto Compacto</h3>
+          <p>Ideal para ciudad, viajes cortos y recorridos diarios.</p>
+          <div class="card-bottom">
+            <div class="price"><strong>$650</strong> <span>/ día</span></div>
+            <button class="card-btn reserve" data-car="Auto Compacto" data-price="$650 / día">Reservar</button>
+          </div>
+        </div>
+      </article>
+             
+      <article class="card reveal" data-category="ejecutivo">
+        <div class="card-img">
+          <img src="img/gris.jpg" alt="Auto ejecutivo">
+          <span class="card-tag">EJECUTIVO</span>
+        </div>
+        <div class="card-body">
+          <h3>Executive Sedan</h3>
+          <p>Confort, elegancia y tecnología para viajes de negocios.</p>
+          <div class="card-bottom">
+            <div class="price"><strong>$950</strong> <span>/ día</span></div>
+            <button class="card-btn reserve" data-car="Executive Sedan" data-price="$950 / día">Reservar</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card reveal" data-category="camioneta">
+        <div class="card-img">
+          <img src="img/blanco.jpg" alt="Camioneta">
+          <span class="card-tag">CAMIONETA</span>
+        </div>
+        <div class="card-body">
+          <h3>SUV Familiar</h3>
+          <p>Espacio y comodidad para familias y aventuras.</p>
+          <div class="card-bottom">
+            <div class="price"><strong>$1,150</strong> <span>/ día</span></div>
+            <button class="card-btn reserve" data-car="SUV Familiar" data-price="$1,150 / día">Reservar</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card reveal" data-category="lujo">
+        <div class="card-img">
+          <img src="img/naranja.jpg" alt="Auto de lujo">
+          <span class="card-tag">PREMIUM</span>
+        </div>
+        <div class="card-body">
+          <h3>Luxury Sport</h3>
+          <p>Una experiencia premium para ocasiones especiales.</p>
+          <div class="card-bottom">
+            <div class="price"><strong>$2,400</strong> <span>/ día</span></div>
+            <button class="card-btn reserve" data-car="Luxury Sport" data-price="$2,400 / día">Reservar</button>
+          </div>
+        </div>
+      </article>
+
+                        </div>
+                </div>
+             </section>
+             
+             <!-- ================= CTA ================= -->
+                        <section class="cta">
+                          <div class="container">
+                            <div class="cta-box reveal">
+                              <div class="eyebrow">Tu próximo viaje empieza aquí</div>
+                              <h2>Conduce tu <span>propia historia.</span></h2>
+                              <p>
+                                Reserva tu vehículo y disfruta una experiencia sencilla,
+                                segura y sin complicaciones.
+                              </p>
+                              <a href="#contacto" class="btn">Reservar ahora →</a>
+                            </div>
+                          </div>
+                        </section>
+
+              <!-- ================= CONTACTO ================= -->
+         <section class="section contact" id="contacto">
+           <div class="container contact-grid">
+              
+    <div class="contact-info reveal">
+      <div class="eyebrow">Contáctanos</div>
+      <h2>¿Listo para<br>salir a la carretera?</h2>
+
+      <p>
+        Escríbenos y te ayudaremos a encontrar el vehículo
+        adecuado para tu próximo viaje.
+      </p>
+
+      <div class="contact-list">
+        <div class="contact-item">
+          <div class="contact-icon">⌖</div>
+          <div><small>Ubicación</small><strong>Av. Principal 123, México</strong></div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">☎</div>
+          <div><small>Teléfono</small><strong>+52 55 1234 0000</strong></div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">✉</div>
+          <div><small>Email</small><strong>info@autorent.com</strong></div>
+        </div>
+      </div>
+    </div>
+ 
+     <form class="form reveal" id="contactForm">
+      <div class="form-grid">
+
+        <div class="field">
+          <label>Nombre</label>
+          <input type="text" required placeholder="Tu nombre">
+        </div>
+
+        <div class="field">
+          <label>Correo electrónico</label>
+          <input type="email" required placeholder="correo@ejemplo.com">
+        </div>
+
+        <div class="field">
+          <label>Teléfono</label>
+          <input type="tel" placeholder="+52 55...">
+        </div>
+
+           <div class="field">
+          <label>Vehículo</label>
+          <select>
+            <option>Seleccionar vehículo</option>
+            <option>Auto Compacto</option>
+            <option>Executive Sedan</option>
+            <option>SUV Familiar</option>
+            <option>Luxury Sport</option>
+          </select>
+        </div>
+                    <div class="field full">
+                      <label>Mensaje</label>
+                      <textarea required placeholder="¿En qué podemos ayudarte?"></textarea>
+                      </div>
+
+                  </div>
+
+                  <button class="btn" type="submit">Enviar solicitud →</button>
+                 </form>    
+            </div>
+           </section>
+       <!-- ================= FOOTER ================= -->
+
+     <footer class="footer">
+  <div class="container footer-inner">
+    <p>© <span id="year"></span> AutoRent. Todos los derechos reservados.</p>
+
+    <div class="socials">
+      <a class="social" href="#" aria-label="Facebook">f</a>
+      <a class="social" href="#" aria-label="Instagram">◎</a>
+      <a class="social" href="#" aria-label="X">𝕏</a>
+      <a class="social" href="#" aria-label="WhatsApp">◉</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ================= MODAL RESERVA ================= -->
+<div class="modal" id="modal">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" aria-label="Cerrar">×</button>
+    <h3>Reservar vehículo</h3>
+    <p>Completa tus datos para solicitar información de disponibilidad.</p>
+
+    <div class="modal-price">
+      <span id="modalCar">Vehículo</span>
+      <strong id="modalPrice">$0</strong>
+    </div>
+
+    <form id="reserveForm">
+      <div class="field">
+        <label>Nombre</label>
+        <input type="text" required placeholder="Tu nombre">
+      </div>
+
+      <div class="field" style="margin-top:14px">
+        <label>Correo</label>
+        <input type="email" required placeholder="correo@ejemplo.com">
+      </div>
+
+      <button class="btn" style="width:100%;margin-top:20px" type="submit">
+        Solicitar reserva →
+      </button>
+    </form>
+  </div>
+</div>
+
+<button class="top-btn" id="topBtn" aria-label="Volver arriba">↑</button>
+
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
+
